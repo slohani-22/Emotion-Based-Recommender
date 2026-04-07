@@ -1,0 +1,22 @@
+# =============================================================================
+# models/ directory
+# Large trained model files must be downloaded separately via Hugging Face.
+# See README for instructions on downloading the distilbert_emotion model:
+#   https://huggingface.co/bhadresh-savani/distilbert-base-uncased-emotion
+# =============================================================================
+models/*
+!models/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large GoEmotions dataset files (download separately from the GoEmotions repo)
+data/goemotions_1.csv
+data/goemotions_2.csv
+data/goemotions_3.csv
+data/cleaned_goemotions.csv
+
+# Gibberish filter data
+data/gibberish/
